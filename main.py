@@ -16,6 +16,8 @@ from infrastructure.persistence.user_model import UserTable  # noqa: F401
 from infrastructure.persistence.audio_model import AudioFile  # noqa: F401
 
 
+import utils.transport
+import utils.session
 # ── App creation ──────────────────────────────────────────────
 app = FastAPI(
     title="Hexagonal API",
